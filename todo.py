@@ -6,7 +6,8 @@ tasks = []
 
 
 def add_task(text):
-    print("add_task is not ready yet.")
+    tasks.append({"text": text, "done": False})
+    print(f"Added task {len(tasks)}: {text}")
 
 
 def view_tasks():
