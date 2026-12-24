@@ -1,0 +1,60 @@
+# Aditya Anil (AV.SC.U4AIE24003)
+"""Simple To-Do List Manager for Full Stack Lab 4, Task 7."""
+
+
+tasks = []
+
+
+def add_task(text):
+    print("add_task is not ready yet.")
+
+
+def view_tasks():
+    print("My tasks:")
+    for i, task in enumerate(tasks, 1):
+        print(f"{i}. {task['text']}")
+
+
+def complete_task(number):
+    print("complete_task is not ready yet.")
+
+
+def delete_task(number):
+    print("delete_task is not ready yet.")
+
+
+def main():
+    while True:
+        print("\n--- To-Do List Manager ---")
+        print("1. Add task")
+        print("2. View tasks")
+        print("3. Complete task")
+        print("4. Delete task")
+        print("0. Exit")
+        try:
+            choice = input("Choose an option: ").strip()
+        except EOFError:
+            break
+        if choice == "1":
+            text = input("Enter task: ").strip()
+            if text:
+                add_task(text)
+        elif choice == "2":
+            view_tasks()
+        elif choice == "3":
+            num = input("Task number to complete: ").strip()
+            if num.isdigit():
+                complete_task(int(num))
+        elif choice == "4":
+            num = input("Task number to delete: ").strip()
+            if num.isdigit():
+                delete_task(int(num))
+        elif choice == "0":
+            print("Bye!")
+            break
+        else:
+            print("Please choose a valid option.")
+
+
+if __name__ == "__main__":
+    main()
