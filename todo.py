@@ -12,8 +12,12 @@ def add_task(text):
 
 def view_tasks():
     print("My tasks:")
+    if not tasks:
+        print("  (no tasks yet)")
+        return
     for i, task in enumerate(tasks, 1):
-        print(f"{i}. {task['text']}")
+        mark = "x" if task["done"] else " "
+        print(f"{i}. [{mark}] {task['text']}")
 
 
 def complete_task(number):
