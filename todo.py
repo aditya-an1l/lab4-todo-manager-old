@@ -21,7 +21,11 @@ def view_tasks():
 
 
 def complete_task(number):
-    print("complete_task is not ready yet.")
+    if 1 <= number <= len(tasks):
+        tasks[number - 1]["done"] = True
+        print(f"Completed task {number}: {tasks[number - 1]['text']}")
+    else:
+        print("Invalid task number.")
 
 
 def delete_task(number):
