@@ -29,7 +29,11 @@ def complete_task(number):
 
 
 def delete_task(number):
-    print("delete_task is not ready yet.")
+    if 1 <= number <= len(tasks):
+        removed = tasks.pop(number - 1)
+        print(f"Deleted task {number}: {removed['text']}")
+    else:
+        print("Invalid task number.")
 
 
 def main():
