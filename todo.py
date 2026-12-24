@@ -22,8 +22,8 @@ def view_tasks():
 
 def complete_task(number):
     if 1 <= number <= len(tasks):
-        tasks[number - 1]["done"] = True
-        print(f"Completed task {number}: {tasks[number - 1]['text']}")
+        tasks[number]["done"] = True
+        print(f"Completed task {number}: {tasks[number]['text']}")
     else:
         print("Invalid task number.")
 
